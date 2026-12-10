@@ -1,0 +1,50 @@
+
+body {
+    font-family: Arial;
+    background: #f0f5f9;
+    margin: 30px;
+    text-align: center;
+}
+
+h1 {
+    background: #087f8c;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    background: #222;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    width: 350px;
+    border-radius: 10px;
+}
+
+input {
+    padding: 10px;
+    margin: 8px;
+}
+
+button {
+    background: #087f8c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+table {
+    margin: auto;
+    background: white;
+}
